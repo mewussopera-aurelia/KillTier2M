@@ -1,0 +1,52 @@
+# KillTier - config.yml
+# Tum bicimler MiniMessage kullanir: https://docs.advntr.dev/minimessage/format.html
+
+points:
+  kill: 5          # Oyuncu oldurunce kazanilan puan
+  death: 5         # Olunce kaybedilen puan
+  min: 0           # Puan bunun altina dusmez
+  max: -1          # Puan ust siniri (-1 = sinirsiz)
+
+# true: oyuncu lava/dusme/mob gibi sebeplerle olurse de puan kaybeder
+# false: sadece baska bir oyuncu tarafindan oldurulunce puan kaybeder
+deduct-on-non-player-death: true
+
+# LuckPerms yukluyse rutbe prefix'ini (KURUCU gibi) isminin onunde goster
+luckperms-prefix: true
+
+# Veriler kac saniyede bir data.yml'e kaydedilsin (minimum 30)
+save-interval-seconds: 300
+
+# Tier atlayinca / dusunce ekranin ortasinda cikan buyuk yazi
+# (yazilar messages.yml icinde: tier-up-title, tier-up-subtitle, tier-down-title, tier-down-subtitle)
+title:
+  enabled: true
+  fade-in-ms: 500
+  stay-ms: 3000
+  fade-out-ms: 1000
+
+# Tier listesi: isim: gereken puan
+# Ismi HT ile baslayanlar HT formatini, digerleri LT formatini kullanir.
+tiers:
+  LT5: 100
+  HT5: 200
+  LT4: 300
+  HT4: 400
+  LT3: 500
+  HT3: 600
+  LT2: 700
+  HT2: 800
+  LT1: 900
+  HT1: 1000
+
+formats:
+  # Tier yazisinin kendisi (<tier> = tier ismi)
+  LT: "<gradient:#FFD700:#FF8C00><tier></gradient>"   # Sari -> Turuncu
+  HT: "<gradient:#FFD700:#FF0000><tier></gradient>"   # Sari -> Kirmizi
+  # Isimden SONRA gorunen kisim. Tieri olmayanlarda hic gorunmez.
+  # Parantez istersen: " <dark_gray>[</dark_gray><tier><dark_gray>]</dark_gray>"
+  suffix: " <tier>"
+  # Sohbet. <rank> = LuckPerms prefix'i (KURUCU gibi), <player> = isim, <suffix> = tier
+  chat: "<rank><player><suffix> <dark_gray>»</dark_gray> <white><message>"
+  # Tab listesi
+  tab: "<rank><player><suffix>"

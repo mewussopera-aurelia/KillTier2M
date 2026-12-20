@@ -1,0 +1,19 @@
+name: KillTier
+version: 1.0.0
+main: me.killtier.KillTierPlugin
+api-version: '1.21'
+folia-supported: true
+softdepend: [LuckPerms]
+description: Kill based tier system (LT5 - HT1) shown in tab and chat.
+commands:
+  tier:
+    description: Tier komutu
+    usage: /tier [oyuncu | set | reset | reload]
+    aliases: [killtier]
+permissions:
+  killtier.use:
+    description: Kendi ve baskalarinin tierini gorme
+    default: true
+  killtier.admin:
+    description: set / reset / reload komutlari
+    default: op

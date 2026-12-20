@@ -1,0 +1,38 @@
+# KillTier - messages.yml (MiniMessage)
+# <prefix> bu dosyadaki "prefix" degerine cevrilir.
+# Bos birakilan mesaj gonderilmez.
+
+prefix: "<gradient:#FFD700:#FF8C00><bold>Tier</bold></gradient> <dark_gray>»</dark_gray> "
+
+unranked: "<gray>Tiersiz"
+
+# Placeholderlar: <amount> <points> <tier> <victim> <killer>
+kill: "<prefix><green>+<amount> puan <gray>(<victim> oldurdun) <dark_gray>| <white><points> puan"
+death: "<prefix><red>-<amount> puan <gray>(<killer> seni oldurdu) <dark_gray>| <white><points> puan"
+death-other: "<prefix><red>-<amount> puan <dark_gray>| <white><points> puan"
+
+tier-up: "<prefix><green>Tebrikler! Yeni tierin: <tier>"
+tier-down: "<prefix><red>Tierin dustu: <tier>"
+
+# Ekranin ortasindaki buyuk yazi (bos birakirsan o kisim gosterilmez)
+tier-up-title: "<bold><tier></bold>"
+tier-up-subtitle: "<green>Yeni tierine yukseldin!"
+tier-down-title: "<bold><tier></bold>"
+tier-down-subtitle: "<red>Tierin dustu"
+
+# /tier bilgi mesajlari. Placeholderlar: <player> <points> <tier> <next> <needed>
+info: "<prefix><white><player> <dark_gray>| <white><points> puan <dark_gray>| <tier> <dark_gray>| <gray>Sonraki: <next> <gray>(<needed> puan)"
+info-max: "<prefix><white><player> <dark_gray>| <white><points> puan <dark_gray>| <tier> <dark_gray>| <gold>En yuksek tier!"
+
+# Admin
+set: "<prefix><green><player> puani <points> olarak ayarlandi. <gray>(<tier><gray>)"
+reset: "<prefix><green><player> sifirlandi."
+reload: "<prefix><green>Ayarlar yeniden yuklendi."
+
+# Hatalar
+no-permission: "<prefix><red>Bunun icin yetkin yok."
+player-not-found: "<prefix><red>Oyuncu bulunamadi."
+invalid-number: "<prefix><red>Gecerli bir sayi gir."
+usage: "<prefix><gray>Kullanim: <white>/tier [oyuncu]"
+usage-admin: "<prefix><gray>Kullanim: <white>/tier [oyuncu] | set <oyuncu> <puan> | reset <oyuncu> | reload"
+console-needs-player: "<prefix><red>Konsoldan bir oyuncu ismi girmelisin."
